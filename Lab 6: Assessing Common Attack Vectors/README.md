@@ -1,4 +1,6 @@
-# Lab Overview:
+# Lab 6: Assessing Common Attack Vectors
+
+## Lab Overview:
 
 This lab focused on the "attacker's perspective," investigating how different motives drive the use of specific attack vectors. By understanding how attackers exploit vulnerabilities, I learned how to better design and implement defensive security controls.
 
